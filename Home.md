@@ -8,8 +8,9 @@ The components of my thesis in this repositry include:
 * Increment Data
 * Statistical Cross-Dating
 * Creating Master Chronologies
-* Graphing Results
 * Detrending
+* Graphing Results
 * Environmental Data Collection
+* Site Map
 * Modelling (gamm)
 * _post hoc_ Power Analysis
