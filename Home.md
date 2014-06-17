@@ -6,11 +6,11 @@ Otoliths are fish earbones, and are similar to tree rings - they both have growt
 
 The components of my thesis in this repositry include:
 * [Increment Data](https://github.com/emboylen/EBHonoursThesis/wiki/Increment-Data)
-* Statistical Cross-Dating
-* Creating Master Chronologies
-* Detrending
-* Graphing Results
-* Environmental Data Collection
-* Site Map
-* Modelling (gamm)
-* _post hoc_ Power Analysis
+* [Statisical Cross-Dating](https://github.com/emboylen/EBHonoursThesis/wiki/Statistical-Cross-Dating)
+* [Creating Master Chronologies](https://github.com/emboylen/EBHonoursThesis/wiki/Creating-Master-Chronologies)
+* [Detrending](https://github.com/emboylen/EBHonoursThesis/wiki/Detrending)
+* [Graphing Results](https://github.com/emboylen/EBHonoursThesis/wiki/Graphing-Results)
+* [Environmental Data Collection](https://github.com/emboylen/EBHonoursThesis/wiki/Environmental-Data Collection)
+* [Site Map](https://github.com/emboylen/EBHonoursThesis/wiki/Site-Map)
+* [Modelling (gamm)](https://github.com/emboylen/EBHonoursThesis/wiki/Modelling)
+* [_post hoc_ Power Analysis](https://github.com/emboylen/EBHonoursThesis/wiki/Power-Analysis)
