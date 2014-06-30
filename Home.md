@@ -14,3 +14,6 @@ The components of my thesis in this repositry include:
 * [Site Map](https://github.com/emboylen/EBHonoursThesis/wiki/7.-Site-Map)
 * [Modelling (gamm)](https://github.com/emboylen/EBHonoursThesis/wiki/8.-Modelling)
 * [_post hoc_ Power Analysis](https://github.com/emboylen/EBHonoursThesis/wiki/9.-Power-Analysis)
+
+
+![](http://www.fishesofaustralia.net.au/images/image/BodianusFrenchiiRLS.jpg)
