@@ -9,7 +9,7 @@ The components of my thesis in this repositry include:
 * [Statisical Cross-Dating](https://github.com/emboylen/EBHonoursThesis/wiki/2.-Statistical-Cross-Dating)
 * [Creating Master Chronologies](https://github.com/emboylen/EBHonoursThesis/wiki/3.-Creating-Master-Chronologies)
 * [Detrending](https://github.com/emboylen/EBHonoursThesis/wiki/4.-Detrending)
-* [Graphing Results](https://github.com/emboylen/EBHonoursThesis/wiki/5.-Graphing-Results)
+* [Assessing Synchrony]()
 * [Environmental Data Collection](https://github.com/emboylen/EBHonoursThesis/wiki/6.-Environmental-Data Collection)
 * [Site Map](https://github.com/emboylen/EBHonoursThesis/wiki/7.-Site-Map)
 * [Modelling (gamm)](https://github.com/emboylen/EBHonoursThesis/wiki/8.-Modelling)
